@@ -9,7 +9,7 @@
 const PREVIEW_MODE=false;
 /* Question log: paste the Google Apps Script web app link here to save each
    question to Lakesha's Google Sheet. Leave empty to turn logging off. */
-const LOG_URL="";
+const LOG_URL="https://script.google.com/macros/s/AKfycbz2tLeG9B3mEUVktKakLFrb5ZG7x090XEoe5xyWhEM9gQQhEblbjExyjM3dzN7xRqz3/exec";
 const OFFICE="(757) 806-4593";
 const EMERGENCY="(757) 806-4593, ext. 2";
 const EMAIL="Yesrent2me@gmail.com";
